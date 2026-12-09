@@ -39,3 +39,13 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Mullie
+.env
+functions/venv/
+functions/__pycache__/
+functions/**/__pycache__/
+functions/.pytest_cache/
+
+# local bundles
+mullie.zip

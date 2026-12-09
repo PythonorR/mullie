@@ -1,25 +1,42 @@
 {
   "expo": {
-    "name": "mullie",
+    "name": "Mullie",
     "slug": "mullie",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "app.mullie"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#F8F5E9",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "app.mullie"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "틀린 문제를 찍어서 연습 문제로 만들기 위해 카메라를 사용해요.",
+          "photosPermission": "틀린 문제 사진이나 스크린샷을 불러오기 위해 사진에 접근해요."
+        }
+      ]
+    ],
+    "scheme": "mullie",
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
